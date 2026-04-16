@@ -1,23 +1,4 @@
-<div id="wrapper">
-    <div id="menu">
-	<a href="add_user.html">link text 1</a>
-	<a href="users.html" class="active">link text 2</a>
-</div>
-	<div id="header">
-		header
-	</div>
-	<div id="container">
-		<div id="sidebar">
-			sidebar
-		</div>
-		<div id="content">
-			content
-		</div>
-	</div>
-	<div id="footer">
-		footer
-	</div>
-</div>
+
 * {
 	box-sizing: border-box;
 }
@@ -27,11 +8,8 @@
 	margin: 30px auto;
 	border: 1px solid black;
 }
-#header {
-	height: 200px;
-	padding: 20px;
-	border: 1px solid black;
-}
+
+
 #container {
 	display: flex;
 }
@@ -41,17 +19,8 @@
 	padding: 20px;
 	border: 1px solid black;
 }
-#sidebar {
-	width: 200px;
-	margin-right: 20px;
-	padding: 20px;
-	border: 1px solid black;
-}
-#footer {
-	height: 200px;
-	padding: 20px;
-	border: 1px solid black;
-}
+
+
 #menu {
 	display: flex;
 }
